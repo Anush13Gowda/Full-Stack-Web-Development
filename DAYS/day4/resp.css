@@ -1,0 +1,15 @@
+
+*{
+    margin: 3px;
+    padding: 3px;
+    box-sizing: border-box;
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: beige;
+    color: blue;
+}

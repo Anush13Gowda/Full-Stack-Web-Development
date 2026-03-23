@@ -1,0 +1,45 @@
+body{
+font-family: Arial;
+background:#f2f2f2;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+
+background:rgb(236, 175, 213);
+padding:30px;
+border-radius:10px;
+text-align:center;
+width:300px;
+box-shadow:0 0 10px rgb(240, 14, 14);
+}
+
+input{
+padding:10px;
+width:80%;
+margin:10px;
+background-color: rgb(161, 169, 232);
+
+}
+
+button{
+padding:10px 15px;
+cursor:pointer;
+background-color: rgb(164, 158, 158);
+}
+
+#loading{
+color:blue;
+}
+
+#error{
+color:red;
+}
+
+#weatherResult{
+margin-top:20px;
+}
+

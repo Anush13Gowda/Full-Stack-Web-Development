@@ -1,0 +1,55 @@
+
+/* 
+selectors:{
+    property:value;
+}
+*/
+
+
+/*element selector*/
+
+h1{
+    color: #0d69fc;
+}
+.bright{
+    background-color: black;
+    color: rgb(211, 18, 18);
+}
+.light{
+    background-color: rgb(30, 210, 51);
+    color: rgb(191, 15, 94);
+}
+
+/* id selector */
+
+#main{
+    color: rgb(255, 77, 0);
+}
+#main1{
+    color: beige;
+    background-color: darkblue;
+}
+
+/* group selector*/
+h1,p{
+    color: rgb(147, 18, 222);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* fonts */
+ body{
+    font-size: medium;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+ }
+
+ /* text alignment */
+h1{
+    text-align: center;
+}
+p{
+    text-align: initial;
+}
+h2{
+    text-align: initial;
+}

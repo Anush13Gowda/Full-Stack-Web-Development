@@ -1,0 +1,37 @@
+/*
+.box{
+    background: #0000ff
+    color(srgb red green blue)
+}
+
+
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.container{
+    height: auto;
+    display: flex;
+    align-items: center;
+}
+
+
+.container{
+    height: auto;
+    display: flex;
+    justify-content:space-evenly ;
+    align-items: center;
+}
+
+*/
+
+*{
+    max-width: 1200px;
+}
+@media(max-width:600px) {
+    .container{
+        flex-direction: column;
+    }
+
+}

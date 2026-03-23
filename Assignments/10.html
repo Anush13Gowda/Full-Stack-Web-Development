@@ -1,0 +1,88 @@
+ 
+<!-- Client–Server architecture is a network model where: 
+
+Client → A device or program that requests services
+(Example: Web browser like Google Chrome)
+
+Server → A powerful computer that provides services or data
+(Example: Web server like Apache HTTP Server)
+
+Client  →  Request  →  Server
+Client  ←  Response ←  Server
+
+
+What Happens When You Open a Website?
+
+Step 1: URL Entered
+
+https://www.google.com
+
+
+Step 2: DNS Lookup
+
+Browser asks: “What is the IP address of google.com?”
+
+DNS (Domain Name System) converts domain → IP address
+
+Example:
+
+google.com 
+ 
+Step 3: TCP Connection
+
+Browser establishes connection using TCP
+
+Performs 3-way handshake:
+
+SYN
+
+SYN-ACK
+
+ACK
+
+Step 4: HTTP/HTTPS Request Sent
+
+Browser sends request like:
+
+GET / HTTP/1.1
+Host: google.com
+
+Step 5: Server Processing
+
+Server receives request
+
+Web server (e.g., Apache)
+
+Fetches HTML files
+
+May interact with database if needed
+
+Step 6: Server Sends Response
+
+Server responds:
+
+HTTP/1.1 200 OK
+Content-Type: text/html
+
+
+And sends:
+
+HTML
+
+CSS
+
+JavaScript
+
+Images
+
+Step 7: Browser Renders Page
+
+Browser:
+
+Parses HTML → builds DOM
+
+Applies CSS
+
+Executes JavaScript
+
+Displays webpage -->

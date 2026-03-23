@@ -1,0 +1,83 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 15px 30px;
+    box-sizing: border-box;
+}
+
+.logo {
+    color: rgb(245, 11, 11);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin-left: 20px;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color: rgb(146, 52, 255);
+}
+
+/* 🔥 Mobile View */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+   
+
+    .nav-links li {
+        margin: 10px 0;
+    }
+}
+
+.Locbar {
+    display:flexbox;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 30px;
+    
+}
+.settings{
+    background-color: beige;
+    color:rgb(0, 0, 0);
+    font-size: 15px;
+    font-weight:normal;
+}
+.support {
+    list-style: none;
+    display: flex;
+    margin-left: 0px;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 0px;
+    background: beige;
+    color: black;
+ 
+}
